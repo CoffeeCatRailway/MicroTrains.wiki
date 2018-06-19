@@ -2,8 +2,8 @@
 _As of right now this wiki purely contains concepts planned for the final version of the mod._
 
 Locomotive:
-- Diesel
-- Steam
+- Diesel Loco
+- Steam Loco
 
 Coaches, Cars and Trucks (Railroad wise):
 - Passenger
